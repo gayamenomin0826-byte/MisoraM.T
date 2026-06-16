@@ -1,0 +1,8 @@
+{
+  "name": "MISORA",
+  "description": "Монголын хамгийн анхны ухаалаг вэбтүүн, манга унших, боловсруулах платформ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
